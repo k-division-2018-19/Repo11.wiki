@@ -4,7 +4,7 @@ Designers: Aditya Patil (1145), Pooja Majali (1023) , Omkar Vernekar (1019) , Pa
 Client: shopping mall,hubli.
 
 
-User: 
+User: PUBLIC
 
 
 
