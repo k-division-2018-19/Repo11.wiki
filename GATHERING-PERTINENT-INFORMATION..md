@@ -23,6 +23,31 @@ Virtually all modern gaming machines make extensive use of solid state electroni
 
 
 ## Existing solutions
+1. Arduino Controlled LED Multi-Player Game on "Shield"
+
+
+The green PCB on top of the Arduino was designed with EasyEda. Once the PCB arrives we should solder all the components on with a soldering iron and solder. It should then be able to slot onto an Arduino just like a shield.
+Once we have built the whole board and put it onto the Arduino, we can download the code from below, or just copy and paste it into Arduino IDE. Upload the code onto the Arduino via a USB cable. Now that the code is saved, the usb cable can be swapped for a 2.1 mm DC power cable as the program is already saved onto the Arduino flash memory, though powering the Arduino with the USB cable is also fine.
+
+How to play
+
+When the program first starts the lights will be flashing back and forth very slowly, keep in mind that the green LEDs might be very dim. Right now the game is in the main menu state. 
+This is a two-player game, each player controls a button in line with the LEDs. The third button is for restarting the game. The aim of the game is to stop the lights when the opposite green LED from your button turns on, this is done by pressing your button. Reference Jabrils' Video if unclear. If you don't press the button at exactly the right time, the red LED that was on when you pressed the button will stay on for 500 ms.It is impossible to score an "own goal". The first to 5 points will win, when this happens, that player's LED will keep flashing, to restart the game, press the button labeled RESTART, or press the Arduino reset button. This will take the game back to the main menu state.
+
+
+2. Memory Game
+How it Works
+This project uses an Arduino Mega control unit, Arduino 3x4 keypad, battery mini display and 7 segment display.
+The numbers are random appear on the display and the player must enter a specific combination of numbers. When a player enters a good set of numbers on the battery display is increased one level.
+ 
+How the Arduino Mega connects to the keypad. Connect the first pin on the left side to pin 8 on the Arduino. Pins from 8 pins to 2 pins on the Arduino Mega control unit.
+ 
+The Display contains 7 segment display is connected to pins 35,37,39,41,47,49,53. See the schematics.
+ 
+
+3.Disco Pong
+![](https://hackster.imgix.net/uploads/attachments/743316/img_20190131_172225_TQ130KEvqJ.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+
 
 
 
