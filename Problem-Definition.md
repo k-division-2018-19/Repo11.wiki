@@ -111,7 +111,7 @@ Based on the information gathered through interaction with client, initial surve
 
 ##  Problem Statement
 
-“Design a machine for wall painting which reduces human work on scaffolds, reduces manpower thereby ensuring human safety and a good quality painting. The machine should cost around 2000 to 4000 Rupees. The weight of the machine should not exceed 5 kilograms and it should be able to paint on the wall at least to the height of 1 meter. The machine should be portable and function automatically. It should paint using single colour and should be cost effective.”
+"Design a gaming machine which is safe(do not edges),user friendly to public , should be cost efficient and attractive to children. the machine should cost less than Rs.5000, also should not occupy space more than 1000 cm^3 and weight less than 2 Kgs.The machine should also be portable, interact with the users by displaying messages. the game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes."
 
 
 
