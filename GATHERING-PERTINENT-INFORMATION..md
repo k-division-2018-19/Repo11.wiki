@@ -8,7 +8,7 @@ Virtually all modern gaming machines make extensive use of solid state electroni
 
 
 ## Sources of information are
-1.  https://youtu.be/vubTGCcW4D8 
+1. https://youtu.be/vubTGCcW4D8 
 
 2. https://youtu.be/8kGl2Yd-clI
 
@@ -18,12 +18,12 @@ Virtually all modern gaming machines make extensive use of solid state electroni
 
 5. https://create.arduino.cc/projecthub/projects/tags/games
 
-6.https://www.hackster.io/gnat-fever/discopong-430752
+6. https://www.hackster.io/gnat-fever/discopong-430752
 
 
 
 ## Existing solutions
-1. Arduino Controlled LED Multi-Player Game on "Shield"
+### 1. Arduino Controlled LED Multi-Player Game on "Shield"
 
 
 ![](https://hackster.imgix.net/uploads/cover_image/file/111515/DSCN0391.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
@@ -39,7 +39,7 @@ This is a two-player game, each player controls a button in line with the LEDs. 
 
 
 
-2. Memory Game
+### 2. Memory Game
 
 
 
@@ -54,10 +54,16 @@ How the Arduino Mega connects to the keypad. Connect the first pin on the left s
 The Display contains 7 segment display is connected to pins 35,37,39,41,47,49,53. See the schematics.
  
 
-3.chess game machine.
 
+ ## 3. Wooden Chess Board with Piece Recognition
+This site describes a fully working chess computer that recognises piece positions using reed switches and signals its move using a LED on each square. https://www.youtube.com/watch?v=f4WUa8H0cPo,It runs from an Arduino which controls the board, connected to a Raspberry PI which runs the chess engine Stockfish and a chess rules library called Chessboard. It is completely self contained, just plug it in, press the green button and you are playing.![](https://hackster.imgix.net/uploads/cover_image/file/107575/Chess%20Computer.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
 
-![](https://hackster.imgix.net/uploads/cover_image/file/107575/Chess%20Computer.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
+|SL. No | COMPONANTS USED | MECHANISMS	| LINKS |
+|-------|-----------------|-------------|-------|
+| a|Electrical   | ||
+|1.|Raspberry Pi Model B+ Board -  RASPBERRY-MODB+-512|runs the chess engine Stockfish and a chess rules library called Chessboard. |https://cpc.farnell.com/raspberry-pi/raspberry-modb-512/raspberry-pi-board-model-b-512mb/dp/SC13456?CMP=EU-Avnet-PLP-cross-sell|
+|2.|Arduino Uno Rev 3|controlls board|https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg|
+
 
 
 ## Working principle
