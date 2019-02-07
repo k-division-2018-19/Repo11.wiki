@@ -46,7 +46,7 @@ Questions such as |  Answers|
 
 Priority among various objectives is set through a technique called Pair-wise Comparison             Chart (PCC) 
 
-|Objectives|Painting Quality|Cost|Color Type|Portable|Score|
+|Objectives|Painting Quality|Cost|Color Type |Score|
 |:---------|:---------------:|:---:|:---------:|:-------:|:----:|
 |safety|***|1|1|1|3|
 |Cost efficient|1|***|0|0|1|
