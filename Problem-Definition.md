@@ -1,7 +1,7 @@
 Designers: Aditya Patil (1145), Pooja Majali (1023) , Omkar Vernekar (1019) , Pallavli K (1144)
 
 
-Client: Shopping Mall, Hubbali.
+Client: Shopping Mall, Hubballi.
 
 
 User: PUBLIC
@@ -13,26 +13,29 @@ Questions such as |  Answers|
 |Objectives|  |
 1.How will the gaming machine be used?|  Recreational purpose |
 2.Which age group of children is a targeted user?|   6-14 years   |
-3.Do you have specific choice of color?| Yes.Attractive to children|
+3.Do you have specific choice of color?| Yes.Attractive to children |
 4.Should it make profit or only for recreation?| Both |
+5.Should the machine be manual or automatic| Manual |
 |Constraints |   |
-1.What should be the size of the gaming machine robot?|Less than 1000 cm^3|
-|2.How much should the gaming machine cost?|  Less than Rs.5000|
+|1.What should be the size of the gaming machine robot?| Less than 1000 cm^3 |
+|2.How much should the gaming machine cost?|  Less than Rs.5000 |
 |3.How much should it weigh?|  1-2Kgs |
-|4.Should the machine be stationary or portable? |Portable |
+|4.Should the machine be stationary or portable? | Portable |
+|5.
 | Functions| |
-|1.For how long player should play at once?  | 5 mins|
-|2.What should be the input to start game?|Money or code |
+|1.For how long player should play at once?  | 5 mins |
+|2.What should be the input to start game?| Money or code |
 |3.How many chances user should get after failing? | 3 times  |
 |4.In what ways it should interact with people?|  By displaying messgaes   |
+|5.What if the player wins?| The player must be awarded with an extra attempt |
 
 
 
 |Observation and from Lit. survey|Requirements|
 |:-------------------------------|:-----------| 
-|1. Based on the weight of similar game machines,it should be user friendly to a child.|Hence the weight of the machine should not exceed more than 2-3 kgs|
-|2.The machine to be kept at any free space available. |Machine should be portable and handy.|
-|3. Based on the cost of competing products in the market.|Cost of the machine should be less than Rs.5000|
+|1. Based on the weight of similar game machines,it should be user friendly to a child.| Hence the weight of the machine should not exceed more than 2-3 kgs |
+|2.The machine to be kept at any free space available. | Machine should be portable and handy. |
+|3. Based on the cost of competing products in the market.| Cost of the machine should be less than Rs.5000 |
 
 
 ## Identify client’s objectives:-
