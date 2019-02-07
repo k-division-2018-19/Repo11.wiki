@@ -26,6 +26,8 @@ Virtually all modern gaming machines make extensive use of solid state electroni
 1. Arduino Controlled LED Multi-Player Game on "Shield"
 
 
+![](https://hackster.imgix.net/uploads/cover_image/file/111515/DSCN0391.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
+
 The green PCB on top of the Arduino was designed with EasyEda. Once the PCB arrives we should solder all the components on with a soldering iron and solder. It should then be able to slot onto an Arduino just like a shield.
 Once we have built the whole board and put it onto the Arduino, we can download the code from below, or just copy and paste it into Arduino IDE. Upload the code onto the Arduino via a USB cable. Now that the code is saved, the usb cable can be swapped for a 2.1 mm DC power cable as the program is already saved onto the Arduino flash memory, though powering the Arduino with the USB cable is also fine.
 
@@ -35,23 +37,42 @@ When the program first starts the lights will be flashing back and forth very sl
 This is a two-player game, each player controls a button in line with the LEDs. The third button is for restarting the game. The aim of the game is to stop the lights when the opposite green LED from your button turns on, this is done by pressing your button. Reference Jabrils' Video if unclear. If you don't press the button at exactly the right time, the red LED that was on when you pressed the button will stay on for 500 ms.It is impossible to score an "own goal". The first to 5 points will win, when this happens, that player's LED will keep flashing, to restart the game, press the button labeled RESTART, or press the Arduino reset button. This will take the game back to the main menu state.
 
 
+
+
 2. Memory Game
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/310221/111_XooVmgFs7J.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
+
 How it Works
 This project uses an Arduino Mega control unit, Arduino 3x4 keypad, battery mini display and 7 segment display.
 The numbers are random appear on the display and the player must enter a specific combination of numbers. When a player enters a good set of numbers on the battery display is increased one level.
- 
+ ![](https://hackster.imgix.net/uploads/attachments/731837/blob_MEHLI334b1.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
 How the Arduino Mega connects to the keypad. Connect the first pin on the left side to pin 8 on the Arduino. Pins from 8 pins to 2 pins on the Arduino Mega control unit.
  
 The Display contains 7 segment display is connected to pins 35,37,39,41,47,49,53. See the schematics.
  
 
-3.Disco Pong
-![](https://hackster.imgix.net/uploads/attachments/743316/img_20190131_172225_TQ130KEvqJ.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+3.chess game machine.
 
 
+![](https://hackster.imgix.net/uploads/cover_image/file/107575/Chess%20Computer.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
 
 
 ## Working principle
+
+This automatic robotic game machine is not designed using complicated components. This machine is simple and portable. The machine is designed using few steels, conveyor shaft, spray gun and a controller unit to control the entire operation of the machine. These machines are compact because of high speed and pressure capabilities. They also have a very small weight to power output ratio and predictable performance i.e. losses are minimum due to less number of moving parts and so gives expected performance. 
+The construction of the robotic gaming machine consists of two main parts. They are
+1. Ardunio: The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack, and a reset button. This contains all the required support needed for a microcontroller.
+
+Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project.
+
+2. Solar cell: When light reaches the p-n junction, the light photons can quickly enter in the junction, through the very thin p-type layer. The light energy, in the form of photons, supplies sufficient energy to the junction to create some electron-hole pairs.
+
+
+3. Battery: A battery is a device, which consists of various voltaic cells. Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations. One half-cell includes electrolyte and the electrode to which anions move, i.e. the anode or negative electrode; the other half-cell includes electrolyte and the electrode to which cations move, i.e. the cathode or positive electrode.
+
 
 
 
