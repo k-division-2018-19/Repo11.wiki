@@ -10,6 +10,20 @@ Virtually all modern gaming machines make extensive use of solid state electroni
 ## Sources of information are
 1.
 
+2. 
+
+
+3.
+
+
+4. 
+
+
+5.
+
+
+6.
+
 
 
 ## Existing solutions
