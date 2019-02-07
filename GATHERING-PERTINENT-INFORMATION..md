@@ -81,6 +81,11 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 
 
 
+## Cost Estimation for the machine
+Looking at the market quality, efficiency, built quality and user friendliness of the product the machine would cost around 2000 to 5000 Rupees.
+
+
+
 
 
 
