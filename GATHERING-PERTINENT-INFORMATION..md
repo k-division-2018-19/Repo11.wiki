@@ -8,21 +8,17 @@ Virtually all modern gaming machines make extensive use of solid state electroni
 
 
 ## Sources of information are
-1.
+1.  https://youtu.be/vubTGCcW4D8 
 
-2. 
+2. https://youtu.be/8kGl2Yd-clI
 
+3. https://youtu.be/vXuttFxP_to
 
-3.
+4. https://randomnerdtutorials.com/19-awesome-robots-you-can-build-with-an-arduino/
 
+5. https://create.arduino.cc/projecthub/projects/tags/games
 
-4. 
-
-
-5.
-
-
-6.
+6.https://www.hackster.io/gnat-fever/discopong-430752
 
 
 
