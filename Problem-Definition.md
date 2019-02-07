@@ -8,7 +8,7 @@ User: PUBLIC
 
 
 
-Questions such as |  this question helps the designer to|
+Questions such as |  Answers|
 |-|-|
 1.How will the gaming machine be used?|  identify clients  objective |
 2.which age group of children is a targeted user?|      |
