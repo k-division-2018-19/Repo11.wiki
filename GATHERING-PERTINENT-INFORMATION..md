@@ -11,15 +11,18 @@ Virtually all modern gaming machines make extensive use of solid state electroni
 1. Rock paper Scissor DIY
 From this video we learnt that easily available materials especially waste materials can be used for various purpose
 .Since '**La Mamka Creative Club**' used cardboard and white paper for their activity as well as our day to day games can be played by different innovative ways with the help of Engineering .
-https://youtu.be/vubTGCcW4D8 
+
+ https://youtu.be/vubTGCcW4D8 
 
 
 
 2. https://youtu.be/8kGl2Yd-clI
 
-3. https://youtu.be/vXuttFxP_to
+3. 
+  https://youtu.be/vXuttFxP_to
 
-4. https://randomnerdtutorials.com/19-awesome-robots-you-can-build-with-an-arduino/
+4. 
+  https://randomnerdtutorials.com/19-awesome-robots-you-can-build-with-an-arduino/
 
 5. https://create.arduino.cc/projecthub/projects/tags/games
 
