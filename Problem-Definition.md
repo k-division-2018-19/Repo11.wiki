@@ -33,7 +33,7 @@ Questions such as |  Answers|
 
 |Observation and from Lit. survey|Requirements|
 |:-------------------------------|:-----------| 
-|1. Based on the weight of similar game machines,it should be user friendly to a child.| Hence the weight of the machine should not exceed more than 2-3 kgs |
+|1. Based on the weight of similar game machines,it should be user friendly to a child.| Hence the weight of the machine should not exceed more than 1-2 kgs |
 |2.The machine to be kept at any free space available. | Machine should be portable and handy. |
 |3. Based on the cost of competing products in the market.| Cost of the machine should be less than Rs.5000 |
 
