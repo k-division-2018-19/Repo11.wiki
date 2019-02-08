@@ -1,4 +1,4 @@
-Designers: Aditya Patil (1145), Pooja Majali (1023) , Omkar Vernekar (1019) , Pallavi K (1144)
+Designers: Aditya Patil (1145), Pooja Majali (1123) , Omkar Vernekar (1119) , Pallavi K (1144)
 
 
 Client: Shopping Mall, Hubballi.
