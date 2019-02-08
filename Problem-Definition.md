@@ -55,7 +55,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |:---------|:---------------:|:---:|:---------:|:-------:|:----:|
 |safety|***|1|1|1|3|
 |Cost efficient|0|***|1|1|2|
-|User friendly|0||***|1|1|
+|User friendly|0|0|***|1|1|
 |Color|0|0|0|***|0|
 
 
@@ -101,7 +101,7 @@ Based on the information gathered through interaction with client, initial surve
 
 4. Maximum playing time should be 5 mins.
 
-5.The player must be awarded with an extra attempt.
+5. The player must be awarded with an extra attempt.
 
 
 
