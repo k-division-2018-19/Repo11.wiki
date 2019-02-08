@@ -21,7 +21,6 @@ Questions such as |  Answers|
 |2.How much should the gaming machine cost?|  Less than Rs.5000 |
 |3.How much should it weigh?|  1-2Kgs |
 |4.Should the machine be stationary or portable? | Portable |
-|5.
 | Functions| |
 |1.For how long player should play at once?  | 5 mins |
 |2.What should be the input to start game?| Money or code |
