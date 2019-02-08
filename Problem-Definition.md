@@ -99,7 +99,7 @@ Based on the information gathered through interaction with client, initial surve
 
 3. Should start the game by code or money.
 
-4. Maximum playing time should be 5 mins.
+4. Maximum playing time should be 5 minutes.
 
 5. The player must be awarded with an extra attempt.
 
