@@ -13,11 +13,11 @@ Questions such as |  Answers|
 |Objectives|  |
 1.How will the gaming machine be used?|  Recreational purpose |
 2.Which age group of children is a targeted user?|   6-14 years   |
-3.Do you have specific choice of color?| Yes.Attractive to children |
+3.Do you have specific choice of color?| No, but attractive to children |
 4.Should it make profit or only for recreation?| Both |
-5.Should the machine be manual or automatic| Manual |
+5.Should the machine be manual or automatic?| Automatic |
 |Constraints |   |
-|1.What should be the size of the gaming machine robot?| Less than 1000 cm^3 |
+|1.What should be the size of the gaming machine robot?| Less than 3375 cm cube  |
 |2.How much should the gaming machine cost?|  Less than Rs.5000 |
 |3.How much should it weigh?|  1-2Kgs |
 |4.Should the machine be stationary or portable? | Portable |
@@ -25,8 +25,8 @@ Questions such as |  Answers|
 |1.For how long player should play at once?  | 5 mins |
 |2.What should be the input to start game?| Money or code |
 |3.How many chances user should get after failing? | 3 times  |
-|4.In what ways it should interact with people?|  By displaying messgaes   |
-|5.What if the player wins?| The player must be awarded with an extra attempt |
+|4.In what ways it should interact with people?|  By displaying messages   |
+|5.What if the player wins?| The player must be awarded with an extra attempt. |
 
 
 
@@ -55,15 +55,15 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |:---------|:---------------:|:---:|:---------:|:-------:|:----:|
 |safety|***|1|1|1|3|
 |Cost efficient|0|***|1|0|1|
-|User friendly|0|1|***|1|2|
+|User friendly|0||***|1|2|
 |Color|0|0|0|***|0|
 
 
 ### Rank the objectives in order of decreasing value of importance and the list is  
-1. Safety
-2. User friendly 
-3. Cost effective
-4. Color
+1. Safety.
+2. User friendly. 
+3. Cost efficient.
+4. Color.
 
 
 
@@ -101,11 +101,13 @@ Based on the information gathered through interaction with client, initial surve
 
 4. Maximum playing time should be 5 mins.
 
+5.The player must be awarded with an extra attempt.
+
 
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a gaming machine which is safe(do not edges),user friendly to public , should be cost efficient and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 1000 cm^3 and weight less than 2 Kgs.The machine should also be portable, interact with the users by displaying messages. The game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes.|
+|Design a gaming machine which is safe(do not edges),user friendly to public , should be cost efficient and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 1000 cm^3 and weight less than 2 Kgs.The machine should also be portable, interact with the users by displaying messages. The game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes and if the player wins, the player must be awarded with an extra attempt.|
 
 
 
