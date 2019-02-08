@@ -72,7 +72,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem version 1.1|
 |:-----------------:| 
-|Design a gaming machine which is safe(do not edges),user friendly to public , should be cost efficient and attractive to children.|
+|Design a gaming machine which is safe(do not have sharp edges),user friendly to public , should be cost efficient and attractive to children.|
 
 
 ## Identify constraints
@@ -87,7 +87,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem definition version  1.2|
 |:-----------------------------:|
-|Design a gaming machine which is safe(do not edges),user friendly to public , should be cost efficient and attractive to children. the machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 Kgs. |
+|Design a gaming machine which is safe(do not have sharp edges),user friendly to public , should be cost efficient and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 kilograms. |
 
 
 
@@ -107,7 +107,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a gaming machine which is safe(do not edges),user friendly to public , should be cost efficient and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 Kgs.The machine should also be portable, interact with the users by displaying messages. The game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes and if the player wins, the player must be awarded with an extra attempt.|
+|Design a gaming machine which is safe(do not have sharp edges),user friendly to public , should be cost efficient and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 Kilograms. The machine should also be portable and should interact with the users by displaying messages. The game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes and if the player wins, the player must be awarded with an extra attempt.|
 
 
 
@@ -119,7 +119,7 @@ Based on the information gathered through interaction with client, initial surve
 
 ##  Problem Statement
 
-"Design a gaming machine which is safe(do not edges),user friendly to public , should be cost efficient and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 Kgs.The machine should also be portable, interact with the users by displaying messages. The game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes."
+"Design a gaming machine which is safe(do not have sharp edges),user friendly to public , should be cost efficient and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 Kilograms. The machine should also be portable and should interact with the users by displaying messages. The game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes and if the player wins, the player must be awarded with an extra attempt."
 
 
 
