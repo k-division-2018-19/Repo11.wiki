@@ -39,15 +39,15 @@
 
 
 CONCEPT GENERATION.
-1. Ball Game.
+Ball Game.
+Concept 1
+
 ![1](https://user-images.githubusercontent.com/47086451/52964615-ba162500-33c8-11e9-9940-58592d440cef.jpeg)
 
-2. Catchy Catch.
-![2](https://user-images.githubusercontent.com/47086451/52964663-dc0fa780-33c8-11e9-85ec-91e0f485d59a.jpeg)
-
-3. Rock Paper Game.
-![3](https://user-images.githubusercontent.com/47086451/52964668-e16cf200-33c8-11e9-9161-ef6f4d5731d8.jpeg)
-
-4.Throw the Ball.
-![4](https://user-images.githubusercontent.com/47086451/52964672-e336b580-33c8-11e9-8a62-88a060ab3161.jpeg)
+concept 2
+![6](https://user-images.githubusercontent.com/47086451/53007607-98b34880-345d-11e9-8959-fb79b1164863.jpeg)
+concept 3
+![7](https://user-images.githubusercontent.com/47086451/53007608-98b34880-345d-11e9-8ed6-f82eb6d727cf.jpeg)
+concept 4
+![5](https://user-images.githubusercontent.com/47086451/53007609-994bdf00-345d-11e9-92cd-7596984d90ac.jpeg)
 
