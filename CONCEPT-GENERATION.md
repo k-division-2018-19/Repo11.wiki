@@ -42,7 +42,7 @@ CONCEPT GENERATION.
 1. Ball Game.
 ![1](https://user-images.githubusercontent.com/47086451/52964615-ba162500-33c8-11e9-9940-58592d440cef.jpeg)
 
-2. Catchy Doll.
+2. Catchy Catch.
 ![2](https://user-images.githubusercontent.com/47086451/52964663-dc0fa780-33c8-11e9-85ec-91e0f485d59a.jpeg)
 
 3. Rock Paper Game.
