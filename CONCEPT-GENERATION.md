@@ -24,9 +24,9 @@
 
 ![black box](https://user-images.githubusercontent.com/47086451/52963846-e0d35c00-33c6-11e9-98fc-1ff2b7ff9768.png)
  
-![screenshot 4](https://user-images.githubusercontent.com/47086451/52964363-204e7800-33c8-11e9-9be9-cb16af1eb681.png)
 
-![screenshot 5](https://user-images.githubusercontent.com/47086451/52964373-25132c00-33c8-11e9-95b5-cbd3ac01236a.png)
+![screenshot 7](https://user-images.githubusercontent.com/47086451/53009072-b33af100-3460-11e9-994a-24e20df7b776.png)
+![screenshot 6](https://user-images.githubusercontent.com/47086451/53009073-b33af100-3460-11e9-95f0-41bac0f636df.png)
 
 ### MORPHOLOGICAL CHART
 
