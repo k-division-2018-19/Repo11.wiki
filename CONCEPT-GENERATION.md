@@ -9,7 +9,7 @@
 
 5. If the player wins, the player must be awarded with an extra attempt.
 
-6. it should be a single player machine.
+6. It should be a single player machine.
 
 7. It should be able to notify the start and end of the process by a displaying on screen.  
 
@@ -17,7 +17,7 @@
 
 | |Input|Output|
 |-|-|-|
-|1.| selection of the right code| the game should start|
+|1.| Selection of the right code| The game should start|
 |2.|Giving different directions to play by pressing keys| Processing of the game|
 |3.| Sensing devices | Displaying the score|
 
@@ -32,22 +32,22 @@
 
 |Functions| Mean 1|Mean 2|Mean 3|Mean 4|
 |-|-|-|-|-|
-|initiation|Code|Money|Keys|Scanning QR|
-|motion|Drives/belts|Wheels|Motor|Gears|
-|sensing/computing| IR sensors| Photo diodes| Photo voltaic cells|CEMOS sensors|
-|display/output| LED display| Lights signals| Audio/alarams| Amoled display|
+|Initiation|Code|Money|Keys|Scanning QR|
+|Motion|Drives/belts|Wheels|Motor|Gears|
+|Sensing/Computing| IR sensors| Photo diodes| Photo voltaic cells|CMOS Sensors|
+|Display/Output| LED display| Lights signals| Audio/alarms| Amoled Display|
 
 
 CONCEPT GENERATION.
-1. ball game.
+1. Ball Game.
 ![1](https://user-images.githubusercontent.com/47086451/52964615-ba162500-33c8-11e9-9940-58592d440cef.jpeg)
 
-2. catchy doll.
+2. Catchy Doll.
 ![2](https://user-images.githubusercontent.com/47086451/52964663-dc0fa780-33c8-11e9-85ec-91e0f485d59a.jpeg)
 
-3. rock paper game.
+3. Rock Paper Game.
 ![3](https://user-images.githubusercontent.com/47086451/52964668-e16cf200-33c8-11e9-9161-ef6f4d5731d8.jpeg)
 
-4.throw the ball.
+4.Throw the Ball.
 ![4](https://user-images.githubusercontent.com/47086451/52964672-e336b580-33c8-11e9-8a62-88a060ab3161.jpeg)
 
