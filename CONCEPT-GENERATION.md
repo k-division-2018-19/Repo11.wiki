@@ -48,6 +48,6 @@ CONCEPT GENERATION.
 3. rock paper game.
 ![3](https://user-images.githubusercontent.com/47086451/52964668-e16cf200-33c8-11e9-9161-ef6f4d5731d8.jpeg)
 
-4.crunchy munchy.
+4.throw the ball.
 ![4](https://user-images.githubusercontent.com/47086451/52964672-e336b580-33c8-11e9-8a62-88a060ab3161.jpeg)
 
