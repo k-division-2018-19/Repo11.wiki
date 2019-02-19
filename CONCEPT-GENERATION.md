@@ -1,5 +1,5 @@
 ## PROBLEM DEFINITION
-"Design a gaming machine which is safe(do not have sharp edges),user friendly to public , used for business purpose and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 Kilograms .Single player can play at once in the gaming machine. The machine should also be portable and should interact with the users by displaying messages. The game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes and if the player wins, the player must be awarded with an extra attempt."
+"Design a gaming machine which is safe(do not have sharp edges),user friendly to public , used for business purpose and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 25*25*25 cm and weight less than 2 Kilograms .Single player can play at once in the gaming machine. The machine should also be portable and should interact with the users by displaying messages. The game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes and if the player wins, the player must be awarded with an extra attempt."
 
 ### FUNCTIONS:
 
@@ -41,8 +41,13 @@
 CONCEPT GENERATION.
 1. ball game.
 ![1](https://user-images.githubusercontent.com/47086451/52964615-ba162500-33c8-11e9-9940-58592d440cef.jpeg)
-2. ![2](https://user-images.githubusercontent.com/47086451/52964663-dc0fa780-33c8-11e9-85ec-91e0f485d59a.jpeg)
 
+2. catchy doll.
+![2](https://user-images.githubusercontent.com/47086451/52964663-dc0fa780-33c8-11e9-85ec-91e0f485d59a.jpeg)
+
+3. rock paper game.
 ![3](https://user-images.githubusercontent.com/47086451/52964668-e16cf200-33c8-11e9-9161-ef6f4d5731d8.jpeg)
+
+4.crunchy munchy.
 ![4](https://user-images.githubusercontent.com/47086451/52964672-e336b580-33c8-11e9-8a62-88a060ab3161.jpeg)
 
