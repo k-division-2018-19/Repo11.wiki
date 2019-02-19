@@ -1,2 +1,40 @@
 ## prioritized objectives and their weightage:
 
+|Objectives| Weightage|
+|-|-|
+|Safety|9|
+|User friendly|7|
+|business purpose|8|
+|color|5|
+
+
+
+# PUGH CHART
+|Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
+|:------|:--------|:--------|:--------|:--------|:--------|
+|Safety|9| ++|  +| ++| Datum|
+|User friendly	|7|++|	-|	+|	Datum|
+|business purpose|8|+	|+	|--|	Datum|
+|color|5|0|	-|	0|Datum|
+|+ Score| |40  |17|25| 0 |
+|-	Score	|0|12|	16|0	|
+|Total	|	|40|	5	|9|
+
+|Design Idea No.|Objective|Score given| Justification|
+|-|-|-|-|
+|1|Safety|18|  |
+| |User friendly|14|  |
+| |Business purpose|8|  |
+| |Color|0|  |
+|2|Safety|9|  |
+| |User friendly|-7|  |
+| |Business purpose|8|  |
+| |Color|-5|  |
+|3|Safety|18|  |
+| |User friendly|7|  |
+| |Business purpose|-16|  |
+| |Color|0|  |
+|4|Safety|0|  |
+| |User friendly|0|  |
+| |Business purpose|0|  |
+| |Color|0|  |
