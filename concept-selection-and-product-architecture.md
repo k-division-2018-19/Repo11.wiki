@@ -59,3 +59,51 @@
 | |If wins all rounds,extra attempt to be given|
 | |Beep alert once the game is done|
 | |If loses the game,display lost the game|
+
+## Clustering the functions and sub functions:
+
+
+## Identified subsystems list:
+
+
+## interaction details:
+**Sub System 1:**
+
+|  |Sub System 2|Sub System 3|Sub System 4|
+|:-|:-|:-|:-|
+|Energy interaction|  |  |  |
+|Data interaction| | | |
+|Material interaction| | | |
+|Spatial Interaction| | | |
+
+**Sub System 2:**
+
+|  |Sub System 1|Sub System 3|Sub System 4|
+|:-|:-|:-|:-|
+|Energy interaction|  |  |  |
+|Data interaction| | | |
+|Material interaction| | | |
+|Spatial Interaction| | | |
+
+**Sub System 3:**
+
+|  |Sub System 1|Sub System 2|Sub System 4|
+|:-|:-|:-|:-|
+|Energy interaction|  |  |  |
+|Data interaction| | | |
+|Material interaction| | | |
+|Spatial Interaction| | | |
+
+
+**Sub System 4:**
+
+|  |Sub System 1|Sub System 2|Sub System 3|
+|:-|:-|:-|:-|
+|Energy interaction|  |  |  |
+|Data interaction| | | |
+|Material interaction| | | |
+|Spatial Interaction| | | |
+
+
+
+
