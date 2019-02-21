@@ -64,30 +64,34 @@
 
 
 ## Identified subsystems list:
+* initiation unit.
+* game processing unit.
+* displaying output unit.
+* final scoring unit.
 
 
 ## interaction details:
-**Sub System 1:**
+** initiation unit:**
 
-|  |Sub System 2|Sub System 3|Sub System 4|
+|  |game processing unit|displaying output unit|final scoring unit|
 |:-|:-|:-|:-|
 |Energy interaction|  |  |  |
 |Data interaction| | | |
 |Material interaction| | | |
 |Spatial Interaction| | | |
 
-**Sub System 2:**
+**game processing unit:**
 
-|  |Sub System 1|Sub System 3|Sub System 4|
+|  | initiation unit|displaying output unit|final scoring unit|
 |:-|:-|:-|:-|
 |Energy interaction|  |  |  |
 |Data interaction| | | |
 |Material interaction| | | |
 |Spatial Interaction| | | |
 
-**Sub System 3:**
+**displaying output unit:**
 
-|  |Sub System 1|Sub System 2|Sub System 4|
+|  | initiation unit|game processing unit|final scoring unit|
 |:-|:-|:-|:-|
 |Energy interaction|  |  |  |
 |Data interaction| | | |
@@ -95,9 +99,9 @@
 |Spatial Interaction| | | |
 
 
-**Sub System 4:**
+**final scoring unit:**
 
-|  |Sub System 1|Sub System 2|Sub System 3|
+|  | initiation unit|game processing unit|displaying output unit|
 |:-|:-|:-|:-|
 |Energy interaction|  |  |  |
 |Data interaction| | | |
