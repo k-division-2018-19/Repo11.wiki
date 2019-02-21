@@ -38,3 +38,16 @@
 | |User friendly|0|  |
 | |Business purpose|0|  |
 | |Color|0|  |
+
+|Functions|SubFunctions|
+|-|-|
+|Initiate the game by code|Select code|
+| |Verify the code|
+| |Time starts|
+|Direct to play the game|Press the correct keys|
+| |Count total wins|
+| |Display the score|
+|Compute the score|Display highest score|
+| |If wins all rounds,extra attempt to be given|
+| |Beep alert once the game is done|
+| |If loses the game,display lost the game|
