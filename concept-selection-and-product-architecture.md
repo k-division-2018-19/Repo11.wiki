@@ -38,7 +38,7 @@
 | |User friendly|0|  |
 | |Business purpose|0|  |
 | |Color|0|  |
-
+## Functions and Subfunctions
 |Functions|SubFunctions|
 |-|-|
 |Initiate the game by code|Select code|
