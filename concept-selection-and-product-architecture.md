@@ -71,27 +71,27 @@
 
 
 ## interaction details:
-** initiation unit:**
+**Initiation unit:**
 
-|  |game processing unit|displaying output unit|final scoring unit|
+|  |game processing unit|displaying output unit|final score unit|
 |:-|:-|:-|:-|
 |Energy interaction|  |  |  |
 |Data interaction| | | |
 |Material interaction| | | |
 |Spatial Interaction| | | |
 
-**game processing unit:**
+**Game processing unit:**
 
-|  | initiation unit|displaying output unit|final scoring unit|
+|  | initiation unit|displaying output unit|Final score unit|
 |:-|:-|:-|:-|
 |Energy interaction|  |  |  |
 |Data interaction| | | |
 |Material interaction| | | |
 |Spatial Interaction| | | |
 
-**displaying output unit:**
+**Displaying output unit:**
 
-|  | initiation unit|game processing unit|final scoring unit|
+|  | initiation unit|game processing unit|Final score unit|
 |:-|:-|:-|:-|
 |Energy interaction|  |  |  |
 |Data interaction| | | |
@@ -99,7 +99,7 @@
 |Spatial Interaction| | | |
 
 
-**final scoring unit:**
+**Final score unit:**
 
 |  | initiation unit|game processing unit|displaying output unit|
 |:-|:-|:-|:-|
