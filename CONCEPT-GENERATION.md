@@ -24,8 +24,7 @@
 
 ![black box](https://user-images.githubusercontent.com/47086451/52963846-e0d35c00-33c6-11e9-98fc-1ff2b7ff9768.png)
  
-
-![screenshot 7](https://user-images.githubusercontent.com/47086451/53009072-b33af100-3460-11e9-994a-24e20df7b776.png)
+![screenshot 9](https://user-images.githubusercontent.com/47086451/53182047-b380eb00-361e-11e9-9efa-8b7701c8bf47.png)
 ![screenshot 6](https://user-images.githubusercontent.com/47086451/53009073-b33af100-3460-11e9-95f0-41bac0f636df.png)
 
 ### MORPHOLOGICAL CHART
