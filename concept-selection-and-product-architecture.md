@@ -5,7 +5,7 @@
 |Safety|9|
 |User friendly|7|
 |business purpose|8|
-|color|5|
+|attractive|5|
 
 
 
@@ -15,7 +15,7 @@
 |Safety|9| ++|  +| ++| Datum|
 |User friendly	|7|++|	-|	+|	Datum|
 |business purpose|8|+	|+	|--|	Datum|
-|color|5|0|	-|	0|Datum|
+|attractive|5|0|	-|	0|Datum|
 |+ Score| |40  |17|25| 0 |
 |-	Score	|0|12|	16|0	|
 |Total	|	|40|	5	|9|
@@ -27,19 +27,19 @@
 |1|Safety|18|  |
 | |User friendly|14|  |
 | |Business purpose|8|  |
-| |Color|0|  |
+| |Attractive|0|  |
 |2|Safety|9|  |
 | |User friendly|-7|  |
 | |Business purpose|8|  |
-| |Color|-5|  |
+| |Attractive|-5|  |
 |3|Safety|18|  |
 | |User friendly|7|  |
 | |Business purpose|-16|  |
-| |Color|0|  |
+| |Attractive|0|  |
 |4|Safety|0|  |
 | |User friendly|0|  |
 | |Business purpose|0|  |
-| |Color|0|  |
+| |Attractive|0|  |
 
 
 ### Our chosen Design:
