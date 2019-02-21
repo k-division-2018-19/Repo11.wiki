@@ -49,8 +49,8 @@
 ## Functions and Sub functions
 |Functions|Sub Functions|
 |-|-|
-|Initiate the game by code|Select code|
-| |Verify the code|
+|Initiate the game by input|Select input|
+| |Verify the input|
 | |Time starts|
 |Direct to play the game|Press the correct keys|
 | |Count total wins|
