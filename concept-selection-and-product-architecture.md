@@ -20,6 +20,8 @@
 |-	Score	|0|12|	16|0	|
 |Total	|	|40|	5	|9|
 
+### Justifications:
+
 |Design Idea No.|Objective|Score given| Justification|
 |-|-|-|-|
 |1|Safety|18|  |
@@ -44,8 +46,8 @@
 ![1](https://user-images.githubusercontent.com/47086451/53181654-f9897f00-361d-11e9-9ecf-6d31bc81f855.jpeg)
 
 ![screenshot 9](https://user-images.githubusercontent.com/47086451/53182047-b380eb00-361e-11e9-9efa-8b7701c8bf47.png)
-## Functions and Subfunctions
-|Functions|SubFunctions|
+## Functions and Sub functions
+|Functions|Sub Functions|
 |-|-|
 |Initiate the game by code|Select code|
 | |Verify the code|
