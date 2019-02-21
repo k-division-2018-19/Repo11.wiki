@@ -1,21 +1,21 @@
-## prioritized objectives and their weightage:
+## Prioritized Objectives and their Weightage:
 
 |Objectives| Weightage|
 |-|-|
 |Safety|9|
 |User friendly|7|
-|business purpose|8|
-|attractive|5|
+|Business purpose|8|
+|Attractive|5|
 
 
 
-# PUGH CHART
+## PUGH CHART
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |:------|:--------|:--------|:--------|:--------|:--------|
 |Safety|9| ++|  +| ++| Datum|
 |User friendly	|7|++|	-|	+|	Datum|
-|business purpose|8|+	|+	|--|	Datum|
-|attractive|5|0|	-|	0|Datum|
+|Business purpose|8|+	|+	|--|	Datum|
+|Attractive|5|0|	-|	0|Datum|
 |+ Score| |40  |17|25| 0 |
 |-	Score	|0|12|	16|0	|
 |Total	|	|40|	5	|9|
@@ -64,13 +64,13 @@
 
 
 ## Identified subsystems list:
-* initiation unit.
-* game processing unit.
-* displaying output unit.
-* final scoring unit.
+* Initiation unit.
+* Game processing unit.
+* Displaying output unit.
+* Final score unit.
 
 
-## interaction details:
+## Interaction Details:
 **Initiation unit:**
 
 |  |game processing unit|displaying output unit|final score unit|
