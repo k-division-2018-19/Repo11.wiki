@@ -61,6 +61,7 @@
 | |If loses the game,display lost the game|
 
 ## Clustering the functions and sub functions:
+![screenshot 11](https://user-images.githubusercontent.com/47086451/53186699-884ec980-3627-11e9-9806-a1f08358b77c.png)
 
 
 ## Identified subsystems list:
