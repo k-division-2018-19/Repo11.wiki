@@ -107,7 +107,7 @@
 |Energy interaction| 0 |0  |0  |
 |Data interaction| 0| 1|1 |
 |Material interaction|0 |0 |0 |
-|Spatial Interaction| 0| 0|0 |
+|Spatial Interaction| 0| 0|1 |
 
 
 
