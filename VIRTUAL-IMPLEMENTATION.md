@@ -4,7 +4,7 @@
 ## FLOWCHART
 
 ## CIRCUIT MODEL
-
+![CIRCUIT 1](https://user-images.githubusercontent.com/47086451/54547983-e6739000-49cc-11e9-98c0-7f199bbde6bc.png)
 ## BILL OF MATERIALS
 
 |SL.NO| COMPONENT| QUANTITY REQUIRED| PROPERTIES|
@@ -21,7 +21,7 @@
 ## FLOWCHART
 
 ## CIRCUIT MODEL
-
+![circuit 2](https://user-images.githubusercontent.com/47086451/54547985-e70c2680-49cc-11e9-83f9-ac007bc2285d.png)
 ## BILL OF MATERIALS
 |SL.NO| COMPONENT| QUANTITY REQUIRED| PROPERTIES|
 |-|-|-|-|
@@ -35,7 +35,7 @@
 ## FLOWCHART
 
 ## CIRCUIT MODEL
-
+![CIRCUIT 3](https://user-images.githubusercontent.com/47086451/54547987-e70c2680-49cc-11e9-8fd6-7426a2d155c5.png)
 ## BILL OF MATERIALS
 |SL.NO| COMPONENT| QUANTITY REQUIRED| PROPERTIES|
 |-|-|-|-|
@@ -46,7 +46,7 @@
 ## FLOWCHART
 
 ## CIRCUIT MODEL
-
+![CIRCUIT 4](https://user-images.githubusercontent.com/47086451/54547982-e6739000-49cc-11e9-8c11-cb5eb8dee6dd.png)
 ## BILL OF MATERIALS
 |SL.NO| COMPONENT| QUANTITY REQUIRED| PROPERTIES|
 |-|-|-|-|
