@@ -1,5 +1,7 @@
 # SUBSYSTEM 1: INITIATION UNIT
 ## 3D MODEL
+![WhatsApp Image 2019-03-20 at 9 11 37 PM](https://user-images.githubusercontent.com/47086451/54698722-c91dfd80-4b55-11e9-9aba-156d3b876575.jpeg)
+
 
 ## FLOWCHART
 ![FC 1](https://user-images.githubusercontent.com/47086451/54698290-1188eb80-4b55-11e9-8115-74cab1c7f676.png)
