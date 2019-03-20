@@ -60,9 +60,3 @@
 |SL.NO| COMPONENT| QUANTITY REQUIRED| PROPERTIES|
 |-|-|-|-|
 |1|LED DISPLAY|1|TO DISPLAY SCORE|
-### TOTAL BILL OF MATERIALS
-
-![bill of materials](https://user-images.githubusercontent.com/47086451/54698549-80fedb00-4b55-11e9-825e-eb9b2d4a18c6.png)
-
-
-
