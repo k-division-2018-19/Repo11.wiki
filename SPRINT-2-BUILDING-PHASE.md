@@ -33,4 +33,6 @@ else if(data=='3')//clockwise<br/>
    
 
 ## PHOTO
+![IMG_20190423_210252943](https://user-images.githubusercontent.com/47086451/56595517-6912ef00-660c-11e9-9e07-4edf2f5acacd.jpg)
+![IMG_20190423_210339616](https://user-images.githubusercontent.com/47086451/56595519-69ab8580-660c-11e9-9018-cb0d8a781d6c.jpg)
 
