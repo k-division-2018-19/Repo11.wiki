@@ -13,23 +13,23 @@ Motor is fixed to the board and the disk of 10 RPM DC motor. It rotates clock an
 * When the ball is put inside the hole, it interacts with score computing unit.
 
 ## PROGRAM
-Rotation of DC motor clock and anti-clock wise.
-else if(data=='3')//clockwise
-        {
-        digitalWrite(8,HIGH);
-        digitalWrite(9,LOW);
-        delay(100);
-        digitalWrite(8,LOW);
-        digitalWrite(9,LOW);
-        }
-        else if(data=='4')//anticlockwise
-        {
-        digitalWrite(8,LOW);
-        digitalWrite(9,HIGH);
-        delay(100);
-        digitalWrite(8,LOW);
-        digitalWrite(9,LOW);
-        }
+Rotation of DC motor clock and anti-clock wise.<br/>
+else if(data=='3')//clockwise<br/>
+        {<br/>
+        digitalWrite(8,HIGH);<br/>
+        digitalWrite(9,LOW);<br/>
+        delay(100);<br/>
+        digitalWrite(8,LOW);<br/>
+        digitalWrite(9,LOW);<br/>
+        }<br/>
+        else if(data=='4')//anticlockwise<br/>
+        {<br/>
+        digitalWrite(8,LOW);<br/>
+        digitalWrite(9,HIGH);<br/>
+        delay(100);<br/>
+        digitalWrite(8,LOW);<br/>
+        digitalWrite(9,LOW);<br/>
+        }<br/>
    
 
 ## PHOTO
