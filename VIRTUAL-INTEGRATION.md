@@ -3,5 +3,7 @@
 ## FLOWCHART OF ENTIRE SYSTEM
 
 ## CIRCUIT DIAGRAM
+![final model](https://user-images.githubusercontent.com/47086451/56592557-8ba30900-6608-11e9-8904-108645058f4d.png)
+
 
 ## BILL OF MATERIAL
