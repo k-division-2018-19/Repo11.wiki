@@ -1,4 +1,5 @@
 ## ASSEMBLY OF ENTIRE SYSTEM
+![MODEL 4](https://user-images.githubusercontent.com/47086451/57220046-8b970600-7017-11e9-99d5-add751406de0.jpeg)
 
 ## FLOWCHART OF ENTIRE SYSTEM
 
@@ -7,3 +8,13 @@
 
 
 ## BILL OF MATERIAL
+Sl.no|Part name|Quantity required|Fabrication process if needed|
+|-|-|-|-|
+|1|High density foam|100 cm X 100 cm|cutting and filing|
+|2|Acrylic sheet|30cm X 30 cm|lazer cutting|
+|3|L clamps|1/2' 12||-|
+|4|nuts and bolts|M4 20|-|
+|5|jumper wires|40|-|
+|6|dc motor|1|-|
+|7|Servo motor|1|-|
+|8|LCD display|1|-|
