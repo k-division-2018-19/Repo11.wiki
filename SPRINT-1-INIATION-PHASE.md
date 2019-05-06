@@ -1,11 +1,12 @@
 # SUBSYSTEM 1:INIATION UNIT
-## VIRTUAL IMPLIMENTATION
+## VIRTUAL IMPLEMENTATION
 ![](https://user-images.githubusercontent.com/47086451/54698722-c91dfd80-4b55-11e9-9aba-156d3b876575.jpeg)
 
-### Process
+## PROCESS
 Initialy we have to put the ball in to the machine by pressing the start button and the ball movement is controlled by a servo motor which rotates in 180 degrees.When ball enters the system the timer starts which is displayed on led.Once the ball fell on the circular plate,we have to fix the ball in a hole by rotating that circular plate.The rotation of circular plate is done by using a DC motor connected to it,through app(we have to press the keys which are present in app to rotate the plate in suitable directions).Then it enters to the processing unit.
-
-### PROGRAM:
+## INTERACTION
+* Interacts with computing score unit to display score.
+## PROGRAM:
 void loop()<br/>
 { <br/>
   lcd.clear();<br/>
@@ -23,3 +24,4 @@ void loop()<br/>
   {<br/>
      start();<br/>
   }<br/>
+## PHOTO
