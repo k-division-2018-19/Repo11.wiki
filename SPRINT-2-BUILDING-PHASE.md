@@ -13,25 +13,67 @@ Motor is fixed to the board and the disk of 10 RPM DC motor. It rotates clock an
 * When the ball is put inside the hole, it interacts with score computing unit.
 
 ## PROGRAM
-Rotation of DC motor clock and anti-clock wise.<br/>
-else if(data=='3')//clockwise<br/>
-        {<br/>
-        digitalWrite(8,HIGH);<br/>
-        digitalWrite(9,LOW);<br/>
-        delay(100);<br/>
-        digitalWrite(8,LOW);<br/>
-        digitalWrite(9,LOW);<br/>
-        }<br/>
-        else if(data=='4')//anticlockwise<br/>
-        {<br/>
-        digitalWrite(8,LOW);<br/>
-        digitalWrite(9,HIGH);<br/>
-        delay(100);<br/>
-        digitalWrite(8,LOW);<br/>
-        digitalWrite(9,LOW);<br/>
-        }<br/>
-   
+int start() 
+<br/>{
+  <br/>lcd.setCursor(0,0);
+  <br/>lcd.print("GAME STARTED");
+  <br/>lcd.setCursor(0,1);
+  <br/>for(int i =0;i<8;i++)
+   <br/> {
+     <br/>lcd.print(".");
+     <br/>delay(100);
+     lcd.print(".");
+     <br/>delay(100);
+   <br/> }
+  <br/>delay(500);
+  
 
+  <br/>while(minutes<3)
+ <br/> {
+    <br/>int irstatus=digitalRead(10);
+    <br/>lcd.setCursor(0, 1);
+    <br/>sprintf(timeline,"%0.2d mins %0.2d secs", minutes, sec);
+    lcd.print(timeline);
+<br/>delay(1000);
+    <br/>sec++;
+   <br/> if (sec == 60)
+    <br/>{
+     <br/> sec = 0;
+    <br/> minutes ++;
+   <br/> }
+    <br/>if(minutes == 3)
+    <br/>{
+   <br/> stop();  
+    <br/>}
+
+   <br/>if (Serial.available() > 0) {
+      <br/>data1 = Serial.read();
+      <br/>Serial.print(inByte);
+      <br/> if(irstatus==HIGH)
+       <br/> score=score+1;
+       <br/>switch(data1)
+      <br/>{ 
+        <br/>case '2':  pos=pos+180;        
+                  <br/> s1.write(pos);
+                   <br/>delay(1000);
+                   <br/>pos=pos-180;        
+                   <br/>s1.write(pos);
+                   <br/>delay(1000);
+                   <br/>break;
+        <br/>case '3': digitalWrite(8,HIGH);
+                  <br/>digitalWrite(9,LOW);
+                  <br/>break;
+        <br/>case '4': digitalWrite(8,LOW);
+                 <br/> digitalWrite(9,HIGH);
+                  <br/>break;
+        <br/>case '5':digitalWrite(8,HIGH);
+                 <br/>digitalWrite(9,HIGH);
+                 <br/>break;
+       <br/>}
+  <br/> }
+  <br/>}
+<br/>return(score);
+<br/>}
 ## PHOTO
 ![IMG_20190423_210252943](https://user-images.githubusercontent.com/47086451/56595517-6912ef00-660c-11e9-9e07-4edf2f5acacd.jpg)
 ![IMG_20190423_210339616](https://user-images.githubusercontent.com/47086451/56595519-69ab8580-660c-11e9-9018-cb0d8a781d6c.jpg)
