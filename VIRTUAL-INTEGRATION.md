@@ -18,3 +18,6 @@ Sl.no|Part name|Quantity required|Fabrication process if needed|
 |6|dc motor|1|-|
 |7|Servo motor|1|-|
 |8|LCD display|1|-|
+## PHOTO
+![Snapchat-963431678](https://user-images.githubusercontent.com/47086451/57220858-8d15fd80-701a-11e9-81b7-e070d8a9ca74.jpg)
+
