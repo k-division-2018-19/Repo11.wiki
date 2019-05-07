@@ -61,47 +61,39 @@
 ## Identified subsystems list:
 * Initiation unit.
 * Game processing unit.
-* Displaying output unit.
 * Final score unit.
 
 
 ## Interaction Details:
 **Initiation unit:**
 
-|  |game processing unit|displaying output unit|final score unit|
+|  |game processing unit|final score unit|
 |:-|:-|:-|:-|
-|Energy interaction|1  | 0 |1  |
-|Data interaction| 1| 0| 1|
-|Material interaction| 0|0 |0 |
-|Spatial Interaction|0 |0 |0 |
+|Energy interaction|1   |1  |
+|Data interaction| 1| 1|
+|Material interaction| 0 |0 |
+|Spatial Interaction|0  |0 |
 
 **Game processing unit:**
 
-|  | initiation unit|displaying output unit|Final score unit|
+|  | initiation unit|Final score unit|
 |:-|:-|:-|:-|
-|Energy interaction| 0 | 0 |0  |
-|Data interaction| 1| 1|0 |
-|Material interaction| 0|0 |0 |
-|Spatial Interaction|0 |0 |0 |
+|Energy interaction| 0 |0  |
+|Data interaction| 1| 0 |
+|Material interaction| 0|0 |
+|Spatial Interaction|0 |0 |
 
-**Displaying output unit:**
 
-|  | initiation unit|game processing unit|Final score unit|
-|:-|:-|:-|:-|
-|Energy interaction| 0 | 0 | 0 |
-|Data interaction| 0| 1| 1|
-|Material interaction|0 | 0|0 |
-|Spatial Interaction| 0| 0|0|
 
 
 **Final score unit:**
 
-|  | initiation unit|game processing unit|displaying output unit|
-|:-|:-|:-|:-|
-|Energy interaction| 1 |0  |0  |
-|Data interaction| 0| 1|1 |
-|Material interaction|0 |0 |0 |
-|Spatial Interaction| 0| 0|1 |
+|  | initiation unit|game processing unit|
+|:-|:-|:-|
+|Energy interaction| 1 |0  |
+|Data interaction| 0| 1|
+|Material interaction|0 |0 |
+|Spatial Interaction| 0| 0|
 
 
 
