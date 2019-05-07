@@ -62,8 +62,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 ### Rank the objectives in order of decreasing value of importance and the list is  
 1. Safety.
 2. User friendly.
-3. Business purpose.
-4. Color.
+3. Color.
 
 
 
@@ -72,7 +71,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem version 1.1|
 |:-----------------:| 
-|Design a gaming machine which is safe(do not have sharp edges),user friendly to public , should be used for business purpose and attractive to children.|
+|Design a gaming machine which is safe(do not have sharp edges),user friendly to public and attractive to children.|
 
 
 ## Identify constraints
@@ -89,7 +88,7 @@ Based on the information gathered through interaction with client, initial surve
 
 |Problem definition version  1.2|
 |:-----------------------------:|
-|Design a gaming machine which is safe(do not have sharp edges),user friendly to public , used for business purpose and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weigh less than 2 kilograms.a single player can play the gaming machine.|
+|Design a gaming machine which is safe(do not have sharp edges),user friendly to public and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weigh less than 2 kilograms.a single player can play the gaming machine.|
 
 
 
@@ -99,17 +98,15 @@ Based on the information gathered through interaction with client, initial surve
 
 2. Interact by displaying messages.
 
-3. Should start the game by code or money.
+3. Maximum playing time should be 5 minutes.
 
-4. Maximum playing time should be 5 minutes.
-
-5. The player must be awarded with an extra attempt.
+4. The player must be awarded with an extra attempt.
 
 
 
 |Problems definition version 1.3|
 |:-----------------------------:|
-|Design a gaming machine which is safe(do not have sharp edges),user friendly to public , used for business purpose and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 Kilograms .Single player can play at once in the gaming machine. The machine should also be portable and should interact with the users by displaying messages. The game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes and if the player wins, the player must be awarded with an extra attempt.|
+|Design a gaming machine which is safe(do not have sharp edges),user friendly to public and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 Kilograms .Single player can play at once in the gaming machine. The machine should also be portable and should interact with the users by displaying messages. The maximum playing time in one attempt should be 3 minutes and if the player wins, the player must be awarded with an extra attempt.|
 
 
 
@@ -121,7 +118,7 @@ Based on the information gathered through interaction with client, initial surve
 
 ##  Problem Statement
 
-"Design a gaming machine which is safe(do not have sharp edges),user friendly to public , used for business purpose and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 Kilograms .Single player can play at once in the gaming machine. The machine should also be portable and should interact with the users by displaying messages. The game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes and if the player wins, the player must be awarded with an extra attempt."
+“Design a gaming machine which is safe(do not have sharp edges),user friendly to public and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 Kilograms .Single player can play at once in the gaming machine. The machine should also be portable and should interact with the users by displaying messages. The maximum playing time in one attempt should be 3 minutes and if the player wins, the player must be awarded with an extra attempt.”
 
 
 
