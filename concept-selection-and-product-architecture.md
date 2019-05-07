@@ -68,7 +68,7 @@
 **Initiation unit:**
 
 |  |game processing unit|final score unit|
-|:-|:-|:-|:-|
+|:-|:-|:-|
 |Energy interaction|1   |1  |
 |Data interaction| 1| 1|
 |Material interaction| 0 |0 |
@@ -77,7 +77,7 @@
 **Game processing unit:**
 
 |  | initiation unit|Final score unit|
-|:-|:-|:-|:-|
+|:-|:-|:-|
 |Energy interaction| 0 |0  |
 |Data interaction| 1| 0 |
 |Material interaction| 0|0 |
