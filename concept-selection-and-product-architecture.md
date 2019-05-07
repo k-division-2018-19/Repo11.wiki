@@ -4,7 +4,6 @@
 |-|-|
 |Safety|9|
 |User friendly|7|
-|Business purpose|8|
 |Attractive|5|
 
 
@@ -14,7 +13,6 @@
 |:------|:--------|:--------|:--------|:--------|:--------|
 |Safety|9| ++|  +| ++| Datum|
 |User friendly	|7|++|	-|	+|	Datum|
-|Business purpose|8|+	|+	|--|	Datum|
 |Attractive|5|0|	-|	0|Datum|
 |+ Score| |40  |17|25| 0 |
 |-	Score	|0|12|	16|0	|
@@ -26,19 +24,15 @@
 |-|-|-|-|
 |1|Safety|18| materials used are insulators and no physical components which might harm the user  |
 | |User friendly|14| since it is very easy to use |
-| |Business purpose|8| it is a paid game |
 | |Attractive|0| Made of simple cardboard so it is less attractive |
 |2|Safety|9| as hammer is used it may hurt sometimes |
 | |User friendly|-7| the game processing is complicated as wee have to use hammer each time  |
-| |Business purpose|8| it is a paid game |
 | |Attractive|-5| due to involvement of pulley it is not a compact game|
 |3|Safety|18| it is safe because it does not have any sharp edges. |
 | |User friendly|7| as it involves app, it is easy to operate. |
-| |Business purpose|-16|as gear mechanism is used,cost of manufacturing is high.  |
 | |Attractive|0| as it is not compact,less attractive. |
 |4|Safety|0| -|
 | |User friendly|0|-  |
-| |Business purpose|0|  -|
 | |Attractive|0| - |
 
 
