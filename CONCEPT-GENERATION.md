@@ -1,11 +1,11 @@
 ## PROBLEM DEFINITION
-"Design a gaming machine which is safe(do not have sharp edges),user friendly to public , used for business purpose and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 25x25x25 cm and weight less than 2 Kilograms .Single player can play at once in the gaming machine. The machine should also be portable and should interact with the users by displaying messages. The game should initiate by a code or inserting money.The maximum playing time in one attempt should be 5 minutes and if the player wins, the player must be awarded with an extra attempt."
+“Design a gaming machine which is safe(do not have sharp edges),user friendly to public and attractive to children. The machine should cost less than Rs.5000, also should not occupy space more than 3375 cm^3 and weight less than 2 Kilograms .Single player can play at once in the gaming machine. The machine should also be portable and should interact with the users by displaying messages. The maximum playing time in one attempt should be 3 minutes and if the player wins, the player must be awarded with an extra attempt.”
 
 ### FUNCTIONS:
 
 1. Interact by displaying messages.
 
-4. Maximum playing time should be 5 minutes.
+4. Maximum playing time should be 3 minutes.
 
 5. If the player wins, the player must be awarded with an extra attempt.
 
