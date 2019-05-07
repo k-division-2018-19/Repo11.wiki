@@ -2,6 +2,7 @@
 ![MODEL 4](https://user-images.githubusercontent.com/47086451/57220046-8b970600-7017-11e9-99d5-add751406de0.jpeg)
 
 ## FLOWCHART OF ENTIRE SYSTEM
+![Screenshot (23)](https://user-images.githubusercontent.com/47086451/57274795-fef15400-70b9-11e9-8a2f-e7801987ad8a.png)
 
 ## CIRCUIT DIAGRAM
 ![final model](https://user-images.githubusercontent.com/47086451/56592557-8ba30900-6608-11e9-8904-108645058f4d.png)
