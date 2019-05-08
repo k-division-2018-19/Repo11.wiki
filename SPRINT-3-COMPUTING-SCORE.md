@@ -40,3 +40,4 @@ Once the game starts, the LCD display will indicate that the "Game Started" and 
  }<br/>
 
 ## PHOTO
+![image2](https://user-images.githubusercontent.com/47058068/57355801-7ee7ee80-718c-11e9-83e3-6cdd98eb044d.jpeg)
